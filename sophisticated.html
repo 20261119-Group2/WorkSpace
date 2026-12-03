@@ -1,0 +1,307 @@
+<!DOCTYPE html><!-- HTML5の宣言 -->
+<html lang="ja"> <!-- HTMLの言語を日本語に設定 -->
+
+<head>
+  <meta charset="utf-8">
+  <title>SophisticatedDesk</title> <!-- タブ表示用であることに注意 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- レスポンシブデザインのための設定 -->
+    <link rel="icon" href="./image/Logo_04.png" type="image/png">
+    <link rel="stylesheet" href="./common.css">
+    <link rel="stylesheet" href="./side.css">
+    <link rel="stylesheet" href="./top.css">
+</head>
+
+
+<body>
+  <!-- ▼ サイトを開いた時のオープニング画面 -->
+<div id="splashScreen" class="splash">
+  <div class="splashContent">
+    <img src="./image/Logo_04.png" alt="SophisticatedDesk" class="splashLogo">
+    <p class="splashText">SophisticatedDesk</p>
+    <div class="splashBarContainer">
+      <div class="splashBar"></div>
+    </div>
+  </div>
+</div>
+<!--ここから、web上に表示する内容を上から描いていく-->
+<header class="globalHeader">
+   <div class="headerLeft">
+    <button class="headerBtn" aria-label="検索">
+      <svg class="icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <span>SEARCH</span>
+    </button>
+  </div>
+
+  <!-- 中央の箱：ロゴ -->
+  <div class="headerLogo">
+    <a href="./index.html">
+      <img src="./image/Logo_04.png" alt="SophisticatedDesk">
+    </a>
+  </div>
+
+  <!-- 右側の箱 -->
+  <div class="headerRight">
+    <button class="headerBtn" aria-label="メニュー">
+      <svg class="icon" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+      <span>MENU</span>
+    </button>
+  </div>
+
+</header>
+
+
+    <picture class="siteBanner">
+    <source srcset="image\desk_01.png 320w"
+     media="(max-width: 1000px)"
+     sizes="90vw">
+    <img src="image\desk_01.png" alt="DESK">
+
+    </picture>
+    
+    <h1><span class="titlecolor"> 洗練されたデスクへ</span></h1>
+
+<section class="siteOverview">
+  <div class="overviewBox">
+    <h2 class="overviewTitle">「SophisticatedDesk」で発信しているモノ・コト</h2>
+    <ul class="overviewList">
+      <li>デスク周りのガジェットやインテリアのレビュー</li>
+      <li>最新のデスク環境・セットアップ紹介</li>
+      <li>配線整理やQOLを上げるおすすめアイテム</li>
+      <li>作業効率を最大化するツール・ノウハウ</li>
+    </ul>
+  </div>
+</section>
+
+  <!-- サイドバー -->
+<div class="sidebar"><!-- サイドバー全体に関して -->
+ <ul class="sideNav"><!-- リンクを箇条書きリストとしてまとめる -->
+  <li class="sideLink sideLinkTop">
+   <a href="./index.html">
+      トップ
+   </a>
+  </li>
+  <li class="sideLink sideLinkMovie">
+     <a href="./movie.html">
+      映画出演
+     </a>
+  </li>
+  <li class="sideLink sideLinkDrama">
+   <a href="./drama.html">
+       ドラマ出演
+   </a>
+  </li>
+  <li class="sideLink sideLinkStage">
+   <a href="./stage.html">
+       舞台出演
+   </a>
+  </li>
+  <li class="sideLink sideLinkPhotobook">
+     <a href="./photobook.html">
+         写真集
+     </a>
+  </li>
+  <li class="sideLink sideLinkBook">
+   <a href="./book.html">
+       出版本
+   </a>
+    </li>
+  <li class="sideLink sideLinkManager">
+   <a href="./manager.html">
+      管理者
+   </a>
+  </li>
+ </ul>
+</div>
+ 
+ <!-- メインカラム -->
+<div class="mainColumn">
+ <div class="mainColumnTop">
+  <h1>
+さあ、理想を探しに出かけよう
+  </h1>
+  <div class="topBody">
+
+
+  <!-- 左エリア -->
+  <div class="topBodyLeft">
+  <img class="topProfileImg" src="./image/Logo_02.png" style="width: 240px; max-width: 100%; height: auto;" />
+  <div class="topProfileItem">
+  <div>
+  SophisticatedDesk
+  </div>
+  <div>
+  生年月日 2006年11月11日
+  </div>
+  <div>
+    血液型 O型
+    </div>
+<div>
+    <a href="./profile.html">
+    プロフィール
+    </a>
+</div>
+</div>
+  <div class="topProfileItem">
+  If you have any enquiries regarding my TV drama or film, or would like to make an enquiry concerning
+  future projects, please do not hesitate to contact me through the following email address.
+  </div>
+<div class="topProfileItem">
+mail:<a href="shigeta@navy.plala.or.jp">shigeta@navy.plala.or.jp</a>
+</div>
+<div class="topProfileItem">
+<div>
+所属:
+</div>
+<div>
+絹田オフィス
+</div>
+  <div>
+    107-0052
+  </div>
+  <div>
+    東京都港区赤坂9-5-29
+  </div>
+  <div>
+  赤坂ロイヤルマンション303
+  </div>
+  <div>
+  TEL : +81-3-5454-8585
+  </div>
+  <div>
+  FAX : +81-3-5410-0588
+  </div>
+  </div>
+  </div>
+
+
+     <!-- 右エリア -->
+      <div class="topBodyRight">
+                <div class="topInfoHeader">
+                    <span class="textEmphasized">★★★ 最新情報 ★★★</span>
+                </div>
+                <div class="topInfoItem">
+                    <div>
+                        ガジェット
+                    </div>
+                    <div class="topInfoItemBody">
+                        <div>
+                            日曜劇場<a href="#">「VIVANTTA!!」</a><span class="textEmphasized">New!</span>
+                        </div>
+                        <div>
+                            2023年7月スタート 毎週日曜よる9時～
+                        </div>
+                        <div>
+                            <a href="#">2023年 大河ドラマ「どうする家康」</a>
+                        </div>
+                        <div>
+                            2023年1月8日(日)スタート
+                        </div>
+                    </div>
+                </div>
+                <div class="topInfoItem">
+                    <div>
+                        ・文房具
+                    </div>
+                    <div class="topInfoItemBody">
+                        <div>
+                            「<a href="#">異動辞令は音楽隊！</a>」
+                        </div>
+                        <div>
+                            2022年8月26日公開
+                        </div>
+                    </div>
+                </div>
+                <div class="topInfoItem">
+                    <div>
+                        ・モニターライト
+                    </div>
+                    <div class="topInfoItemBody">
+                        <div>
+                            「<a href="#">Ｅテレ「コズミックフロントΩ」 ナビゲーター</a>」
+                        </div>
+                        <div>
+                            2022年8月2日放送開始
+                        </div>
+                    </div>
+                </div>
+                <div class="topInfoItem">
+                    <div>
+                        当サイトの内容、テキスト、画像等の無断転載・無断使用を固く禁じます。
+                    </div>
+                    <div>
+                        また、まとめサイト等への引用を厳禁致します。
+                    </div>
+                    <div>
+                        お問い合わせはメールでご連絡をお願い致します。
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="menuOverlay" id="menuOverlay"></div>
+
+<!-- 画面右側からスライドしてくるメニュー本体 -->
+<nav class="drawerMenu" id="drawerMenu">
+  <button class="closeBtn" id="closeBtn" aria-label="閉じる">&times;</button>
+  
+  <div class="drawerContent">
+    <h3>MENU</h3>
+    <ul>
+      <li><a href="./index.html">トップページ</a></li>
+      <li><a href="./setups.html">デスクセットアップ</a></li>
+      <li><a href="./gadgets.html">ガジェットレビュー</a></li>
+      <li><a href="./cables.html">配線整理・ノウハウ</a></li>
+      <li><a href="./profile.html">プロフィール / サイトについて</a></li>
+    </ul>
+  </div>
+</nav>
+
+<script>
+
+  // ページが完全に読み込まれたら実行
+ window.addEventListener('load', () => {
+  const splash = document.getElementById('splashScreen');
+
+  // 1.5秒（1500ミリ秒）たったら、ふんわり消すクラスを追加する
+  setTimeout(() => {
+    splash.classList.add('fade-out');
+  }, 1500);
+});
+
+// 要素を取得する
+const menuBtn = document.querySelector('.headerRight .headerBtn');
+const drawerMenu = document.getElementById('drawerMenu');
+const menuOverlay = document.getElementById('menuOverlay');
+const closeBtn = document.getElementById('closeBtn');
+
+// 1. 「MENU」ボタンを押したらメニューを開く
+menuBtn.addEventListener('click', () => {
+  drawerMenu.classList.add('active');
+  menuOverlay.classList.add('active');
+});
+
+// 2. 「×」ボタンを押したらメニューを閉じる
+closeBtn.addEventListener('click', () => {
+  drawerMenu.classList.remove('active');
+  menuOverlay.classList.remove('active');
+});
+
+// 3. 黒い背景部分をクリックしてもメニューを閉じる
+menuOverlay.addEventListener('click', () => {
+  drawerMenu.classList.remove('active');
+  menuOverlay.classList.remove('active');
+});
+</script>
+</body>
+
+</html>
