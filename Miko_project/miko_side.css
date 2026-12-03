@@ -1,0 +1,34 @@
+.sidebar {
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    width: 220px;
+    height: 100vh;
+
+    background: #ffe4ec;
+
+    overflow-y: auto;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    border-bottom: 1px solid pink;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+}
+
+.sidebar a:hover {
+    background: pink;
+}

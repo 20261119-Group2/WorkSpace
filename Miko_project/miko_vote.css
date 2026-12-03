@@ -1,0 +1,30 @@
+.voteBox {
+    text-align: center;
+}
+
+.eliteBtn,
+.ponBtn {
+
+    border: none;
+
+    padding: 12px 25px;
+
+    font-size: 18px;
+
+    margin: 10px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.eliteBtn {
+    background: #ff69b4;
+    color: white;
+}
+
+.ponBtn {
+    background: #87cefa;
+    color: white;
+}
+

@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #fff5f7;
+}
+
+header {
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+header h1 {
+    font-size: 3rem;
+    text-shadow:
+        2px 2px 5px black;
+}
+
+.titleColor {
+    color: deeppink;
+}
+
+.banner{
+    width: auto;
+    max-width:Auto;
+    height:Auto;
+}
+
+.container {
+    display: flex;
+}
+
+footer {
+    text-align: center;
+    background: #ffb6c1;
+    padding: 15px;
+    margin-top: 20px;
+}
